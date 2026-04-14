@@ -39,7 +39,7 @@ export default function LiveDemo() {
             className="inline-flex items-center gap-2 font-mono bg-accent-primary/10 text-accent-primary border border-accent-primary/40 rounded-xl px-8 py-3 text-sm tracking-wider hover:bg-accent-primary/20 hover:border-accent-primary/70 transition-colors duration-200">
             <span>▶</span> Watch Live Presentation
           </a>
-          <a href="https://github.com/rapidcoderx/self-aware-api-platform" target="_blank" rel="noopener noreferrer"
+          <a href="https://github.com/satscanada/self-aware-api-platform" target="_blank" rel="noopener noreferrer"
             className="inline-block font-mono text-star-white border border-star-white/30 rounded-xl px-8 py-3 text-sm tracking-wider hover:border-star-white/70 hover:bg-star-white/5 transition-colors duration-200">
             View on GitHub →
           </a>
